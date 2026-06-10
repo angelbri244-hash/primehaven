@@ -1,0 +1,59 @@
+h1{
+
+    text-align: center;
+    color: rgb(245, 9, 9);
+    text-decoration: underline;
+
+
+}
+
+#shipping{
+
+    font-style: italic;
+
+}
+
+#paragraph{
+
+    font-weight: bolder;
+}
+
+.one{
+    margin-left: 30px;
+
+}
+
+#benefits{
+
+    background-color: aqua;
+    margin: 60px;
+    padding: 40px;
+    border-radius: 20px;
+}
+
+
+#benefits button{
+
+    background-color: black;
+    color: azure;
+
+}
+
+#benefits:hover{
+
+    background-color: grey;
+    color: azure;
+
+}
+
+#vip{
+
+    display: flex;
+    gap: 20px;
+
+}
+
+#courses{
+
+    display: flex;
+}
